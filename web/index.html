@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casos Solidity · Laboratorio de contratos</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar" class="sidebar abierto">
+      <div class="marca">
+        <span class="marca-simbolo">▣</span>
+        <span class="marca-texto">CASOS<br />SOLIDITY</span>
+      </div>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir o cerrar menú">
+        <span class="menu-palabra menu-abierto">MENU</span>
+        <span class="menu-palabra menu-cerrado">CLOSE</span>
+        <span class="menu-puntos"><i></i><i></i></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Contratos"></nav>
+
+      <div class="sidebar-pie">
+        <span>CHAIN 31337</span>
+        <span>ETH FICTICIO</span>
+      </div>
+    </aside>
+
+    <main id="principal" class="principal">
+      <header class="barra">
+        <span id="estado" class="estado">CONECTANDO…</span>
+        <span id="bloque" class="bloque"></span>
+      </header>
+      <div id="contenido" class="contenido"></div>
+    </main>
+  </div>
+
+  <script src="/vendor/ethers.umd.min.js"></script>
+  <script src="/contracts-data.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
